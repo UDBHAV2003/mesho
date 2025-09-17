@@ -1,0 +1,336 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-inline: 10px;
+}
+.mesho-logo{
+    width: 78px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+nav{
+    width: 100%;
+
+}
+
+.papa-boss{
+    /* min-width: 50px; */
+    justify-content: center;
+    /* width: 100%; */
+    height: 80px;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    gap: 3px;
+   
+}
+
+.parent{
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 11px;
+    border: 1px solid gray;
+    border-radius: 3px;
+    margin-left: 10px;
+    
+}
+.icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 5px;
+    padding-right: 4px;
+    color: grey;
+   
+}
+
+
+input{
+    font-size: 18px;
+    width: 323px;
+    outline: none;
+    border: none;
+    height: 21px;
+    margin-left: 3px;
+}
+
+
+/* ***************************************************************** */
+
+.grandpa{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    /* gap: 30px; */
+    /* margin-inline: 30px; */
+}
+span{
+    display: block;
+    /* background-color: green; */
+    /* margin-inline: 40px; */
+    
+}
+.mobile{
+    min-width: 50px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    margin-right: 8px;
+    cursor: pointer;
+    
+    /* background-color: red; */
+
+}
+.mobile i{
+    margin-right: 4px;
+
+}
+
+
+.mobile:hover{
+    color: #9f2089;
+}
+.profile:hover{
+    color:  #9f2089;
+    font-size: 900;
+}
+
+.grand-son{
+    display: flex;
+    align-items: center;
+    margin-left: 24px;
+    margin-right: 24px;
+}
+.break{
+    width: 1px;
+    height: 40px;
+    background-color: gray;
+    cursor: pointer;
+}
+.supplier{
+    margin-left: 24px;
+    margin-right: 24px;
+    cursor: pointer;
+}
+.news{
+    margin-left: 24px;
+    margin-right: 24px;
+    cursor: pointer;
+    
+}
+.grandpa .profile i{
+    padding: 15px;
+    /* display: flex; */
+    /* align-items: center; */
+    /* justify-content: center; */
+}
+.shopping{
+    margin-left: 24px;
+    margin-right: 24px;
+
+}
+.profile{
+    margin-left: 24px;
+    cursor: pointer;
+}
+.mini-nav{
+    height:50px;
+    min-width: 400px;
+    display:flex;
+    gap: 20px;
+    font-size: 18px;
+    font-weight:200;
+    /* padding-inline: 10px; */
+}
+.women{
+    display: flex;
+    padding-inline: 8px;
+    align-items: center;
+}
+.women-western{
+    display: flex;
+    align-items: center;
+    padding-inline: 8px;
+}
+.men{
+    display: flex;
+    align-items: center;
+    padding-inline: 8px;
+}
+.kid{
+    display: flex;
+    align-items: center;
+    padding-inline: 8px;
+}
+.home{
+    display: flex;
+    align-items: center;
+    padding-inline: 8px;
+}
+.beauty{
+    display: flex;
+    align-items: center;
+    padding-inline: 8px;
+}
+.jwellery{
+    display: flex;
+    align-items: center;
+    padding-inline: 8px;
+}
+.footwear{
+    display: flex;
+    align-items: center;
+    padding-inline: 8px;
+}
+.electronic{
+    display: flex;
+    align-items: center;
+    padding-inline: 8px;
+}
+.star-line{
+    width: 100%;
+    height: 1px;
+    background-color: grey;
+}
+.end-line{
+    width: 100%;
+    height: 1px;
+    background-color: grey;
+}
+.main-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    
+
+    
+}
+.main-section{
+    display: flex;
+    max-width: 100%;
+    height:400px;
+    
+    /* background-color: red; */
+}
+.child1{
+    width: 50%;
+    /* height:400px; */
+    /* background-color: green; */
+    padding-block: 40px;
+    padding-left: 48px;
+    padding-right: 45px;
+    
+
+}
+.child2{
+    width: 50%;
+    /* height: 400px; */
+    /* background-color: yellow; */
+    object-fit: cover;
+}
+
+.price{
+    font-size: 48px;
+    font-family: Shrikhand;
+    font-weight: 100;
+}
+.child-container{
+    display: flex;
+    margin-top: 28px;
+    color: #353534;
+}
+.playstore{
+    width: 260px;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    padding-left: 9px;
+    background-color: #9f2089;
+    border-radius: 3px;
+    font-weight: 600;
+    color: #fff;
+}
+.playstore span{
+    margin-left: 16px;
+}
+.child-little{
+    width: 1px;
+    height: 35px;
+    background-color: grey;
+    
+}
+.child-dada{
+    /* padding-inline: 8px; */
+    display: flex;
+    margin-left: 3px;
+    /* gap: 8px;  */
+    
+}
+.child-dada span{
+    padding-inline: 8px;
+}
+
+.dilivery{
+    /* padding-inline: 8px; */
+    display: flex;
+    column-gap: 10px;
+    margin-left: 3px;
+}
+.dilivery span{
+    padding-inline: 8px;
+}
+
+.child3 {
+    display: flex;
+    margin-left: 3px;
+
+    
+    /* padding-left: 8px; */
+}
+
+.child3 span{
+    padding-left: 8px;
+}
+.img-container{
+    max-width: 512px;
+    max-height: 334px;
+    margin: 35px 0px 20px 30px;
+    
+
+}
+.hero-section{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-block: 60px;
+}
+.special-line{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 2px;
+    background-color: red;
+}
+.categories{
+    
+ 
+    /* display: flex; */
+}
